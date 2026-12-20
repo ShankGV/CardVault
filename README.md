@@ -1,28 +1,29 @@
 # CardVault
 
-Minimal, offline Android card vault focused on secure storage and fast copy/paste.
+[![Download APK](https://img.shields.io/badge/Download-CardVault%20APK-black?style=for-the-badge&logo=android)](https://github.com/ShankGV/CardVault/releases/tag/latest)
 
-## Build from a phone
+Minimal, offline Android card vault focused on secure card storage, physical card-stack design, and fast copy/paste.
 
-1. Create a new GitHub repository.
-2. Upload the contents of this folder to the repository's `main` branch.
-3. Open **Actions → Build CardVault APK → Run workflow**.
-4. When the workflow finishes, open the run and download the **CardVault-debug-apk** artifact.
-5. Extract the APK and install it on your Android phone.
+## 📱 Download & Install
 
-The repository workflow builds the debug APK in GitHub Actions; no Android Studio is required on your phone.
+- 🚀 **[Download Latest CardVault APK](https://github.com/ShankGV/CardVault/releases/tag/latest)** — Direct download link for the `.apk` file.
+- ⚙️ **[GitHub Actions Artifacts](https://github.com/ShankGV/CardVault/actions)** — View automated build logs and build artifacts.
 
-## Product scope
+## Product Scope
 
-- Local card storage
-- One-tap copy for card fields
-- Statement date stored as reference only
+- Offline local card storage (0 internet permissions)
+- Interactive CRED-style physical card-stack UI design
+- One-tap inline copy for card fields
 - Biometric/device credential unlock
 - Screenshot protection
-- Encrypted local preferences
-- No Internet permission
-- No accounts, cloud sync, analytics, ads, payment reminders, or notifications
+- Encrypted local preferences & Encrypted SAF backups
+- Search, network filtering, and sorting
+- Multi-select mode & right-to-left swipe quick actions
+- No accounts, cloud sync, analytics, ads, or telemetry
 
-## Important
+## Build from Source
 
-This is a development build. Before storing real card credentials, perform a security review and test the complete release build. The current implementation uses AndroidX Security Crypto encrypted preferences and biometric/device credential authentication.
+```bash
+./gradlew :app:assembleDebug
+```
+The APK will be generated at `app/build/outputs/apk/debug/app-debug.apk`.
