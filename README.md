@@ -1,13 +1,13 @@
 # CardVault
 
-[![Download APK](https://img.shields.io/badge/Download-CardVault%20APK-black?style=for-the-badge&logo=android)](https://github.com/ShankGV/CardVault/releases/tag/latest)
+[![Download APK](https://img.shields.io/badge/Download-CardVault%20APK-black?style=for-the-badge&logo=android)](https://github.com/ShankGV/CardVault/releases)
 
 Minimal, offline Android card vault focused on secure card storage, physical card-stack design, and fast copy/paste.
 
 ## 📱 Download & Install
 
-- 🚀 **[Download Latest CardVault APK](https://github.com/ShankGV/CardVault/releases/tag/latest)** — Direct download link for the `.apk` file.
-- ⚙️ **[GitHub Actions Artifacts](https://github.com/ShankGV/CardVault/actions)** — View automated build logs and build artifacts.
+- 🚀 **[Download Latest CardVault Release](https://github.com/ShankGV/CardVault/releases)** — Download the `.apk` file directly.
+- ⚙️ **[GitHub Actions Builds & Artifacts](https://github.com/ShankGV/CardVault/actions)** — View automated build logs and artifacts.
 
 ## Product Scope
 

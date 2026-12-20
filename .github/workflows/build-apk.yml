@@ -4,6 +4,8 @@ on:
   workflow_dispatch:
   push:
     branches: [ "main" ]
+    tags:
+      - "v*"
 
 permissions:
   contents: write
@@ -39,9 +41,9 @@ jobs:
       - name: Create or Update GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: latest
-          name: "CardVault Latest Build"
-          body: "Latest automated APK build for CardVault."
+          tag_name: v1.0.0
+          name: "CardVault Release v1.0.0"
+          body: "Automated APK build for CardVault."
           files: app/build/outputs/apk/debug/*.apk
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
