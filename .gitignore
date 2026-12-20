@@ -1,0 +1,37 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Gradle caches
+.gradle/
+.kotlin/
+
+# Local machine configuration
+local.properties
+
+# Build outputs
+build/
+**/build/
+
+# APK / App Bundle outputs
+*.apk
+*.aab
+
+# Signing keys - NEVER commit these
+*.jks
+*.keystore
+
+# Native build files
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
